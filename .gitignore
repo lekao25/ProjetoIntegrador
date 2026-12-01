@@ -1,0 +1,15 @@
+# Arquivos compilados Java
+bin/
+out/
+target/
+*.class
+
+# Documentação HTML gerada localmente pelo javadoc
+docs/javadoc/
+
+# Configurações locais de IDE e sistema
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
