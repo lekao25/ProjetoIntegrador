@@ -116,6 +116,6 @@ flowchart TD
 
 ## 8. Registro de Evidência — Commit Conjunto de Código e Documentação
 
-* **Hash curto do commit:** `[PREENCHER_HASH_DO_COMMIT]`
+* **Hash curto do commit:** `d21712a`
 * **Quantidade de arquivos alterados no commit:** `7`
 * **Escopo:** Atualização conjunta dos contratos Javadoc nas interfaces/serviços (`AlunoDAO`, `ServicoAluno`, `FonteDeAlunos`, `FachadaMatricula`, `EstadoMatricula`, `Desconto`) e da documentação arquitetural no `README.md`.
